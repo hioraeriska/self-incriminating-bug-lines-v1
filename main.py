@@ -1,6 +1,8 @@
 import os
 from pathlib import Path
 
+"""Write the single self-incriminating bug-report subject line."""
+
 LINE = 'Maps announced "arriving at your ex\'s house" to my date because I never renamed it from Home.'
 
 
